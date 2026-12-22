@@ -3,6 +3,8 @@ Generate a password in Python!
 
 ## You get 3 options
 
+| Option | What it is | Explanation |
+| --- | --- | --- |
 | 1 | Random letters | Your password will have random letters |
 | --- | --- | --- |
 | 2 | Random everything | Your password will have every letter, number, and punctuation |
